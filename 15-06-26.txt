@@ -1,0 +1,11 @@
+--------15 June 2026----------
+
+#DSA
+ 
+ * Star patterns
+ * Two pointers
+ * Hash Map
+
+ 1.two sum   -   https://leetcode.com/problems/two-sum/submissions/2034269473/
+ 2. most contained water  - https://leetcode.com/problems/container-with-most-water/description/
+ 3. merge sorted array - https://leetcode.com/submissions/detail/2033675903/
