@@ -1,0 +1,7 @@
+#recursion basics
+
+* Palindrome
+* fibnocci
+* sum of first n numbers
+* factorial
+* powers
